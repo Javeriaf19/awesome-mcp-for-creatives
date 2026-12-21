@@ -70,6 +70,7 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 | :--- | :--- | :--- |
 | **[Zapier Central / MCP](https://github.com/zapier/zapier-mcp)** | Gives AI access to 6,000+ app actions (social scheduling, Slack notifications, form triggers, Webhooks). | **The ultimate Swiss Army knife:** The fastest way to connect niche apps without custom code. Use when no dedicated MCP exists. |
 | **[Notion MCP](https://github.com/suekou/mcp-notion-server)** | Read and write to Notion databases, content calendars, project trackers, and moodboards. | If your creative roadmaps and client deliverables live in Notion, this completes the feedback loop seamlessly. |
+| **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** | Creates a narrated draft from a brief and reference assets, then revises the same production by task ID. | **When to use:** Produce a first cut from an approved brief and product images. **When to skip:** Use a local editor for precise timeline cuts or offline footage. The MCP server is open source and hosted rendering is metered. |
 | **[Media Toolkit / FFmpeg MCP](https://github.com/modelcontextprotocol/servers)** | Slice videos, convert audio/video formats, compress assets, and extract audio tracks locally. | A lifesaver for video creators, podcasters, and motion designers needing fast batch file transformations. |
 
 ---
