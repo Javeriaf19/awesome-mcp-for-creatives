@@ -1,4 +1,4 @@
-﻿# Awesome MCP for Creatives & Freelancers
+# Awesome MCP for Creatives & Freelancers
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Model Context Protocol](https://img.shields.io/badge/MCP-Compatible-blue.svg)](https://modelcontextprotocol.io)
@@ -56,7 +56,7 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
-| **[Gmail MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive)** | Read, search, draft, and send emails directly through your AI assistant. | Pairs perfectly with Calendar MCP for automated client communication and meeting follow-ups. |
+| **[Gmail MCP](https://github.com/modelcontextprotocol/servers)** | Read, search, draft, and send emails directly through your AI assistant. | Pairs perfectly with Calendar MCP for automated client communication and meeting follow-ups. |
 | **[Google Calendar MCP](https://github.com/modelcontextprotocol/servers)** | Check availability, create/update events, and reason over client schedules in natural language. | Essential for auto-drafting *"Here is my availability for a discovery call"* responses. |
 | **[Google Drive MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/gdrive)** | Search, read, and manage files, folders, and client assets stored on Google Drive. | Pull client briefs, PDF proposals, and brand assets directly into conversations instead of manual uploading. |
 | **[Stripe MCP](https://github.com/stripe/agent-toolkit)** | Query payments, customer invoices, subscription status, and invoice summaries via natural language. | Only worth connecting once you are invoicing clients directly through Stripe; otherwise skip. |
@@ -102,7 +102,8 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 | :--- | :--- | :--- |
 | **[GitHub MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/github)** *(Official)* | Search repositories, manage issues, read pull requests, and push code changes. | Essential once you start publishing web apps, portfolio templates, or open-source resources. |
 | **[Playwright MCP](https://github.com/executeautomation/mcp-playwright)** | Full browser automation — navigate pages, click buttons, fill forms, and take screenshots. | Useful for visual regression testing of landing pages, capturing screenshots, and dynamic web scraping. |
-| **[Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** *(Official)* | Read, search, diff, and manipulate local Git repositories. | Pairs with GitHub MCP for seamless local-to-remote version control. |
+| **[Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** *(Official)* | Read, search, diff, and manipulate local Git repositories. | Pairs with GitHub MCP for local-to-remote version control. |
+| **[Glide MCP](https://github.com/SrivarsanK/Glide)** | Local-first visual UI editor for React, Next.js, Vue, Svelte & Astro with 18 MCP tools and atomic AST write-back. | Ideal for design engineers who want to inspect and edit live UI visually while syncing real source diffs with AI agents. |
 
 ---
 
