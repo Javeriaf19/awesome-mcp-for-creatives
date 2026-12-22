@@ -44,11 +44,12 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
-| **[Figma MCP](https://github.com/GLips/Figma-Context-MCP)** | Lets AI read Figma files, extract design tokens/components, generate code from design frames, and inspect layouts. | **Must-have for UI/UX designers:** Closes the design-to-code gap without manual handoff specs. |
-| **[Canva MCP](https://github.com/modelcontextprotocol/servers)** | Connects AI agents to Canva to create, edit, and export graphics, manage brand kits, and draft assets. | Great for freelancers doing high-volume social/content design who want AI to draft initial visual templates. |
-| **[ComfyUI / Stable Diffusion MCP](https://github.com/yannick-cw/comfyui-mcp)** | Triggers local or remote ComfyUI workflows, generating AI imagery, upscaling, and background removal on command. | Best for visual creators who already use Stable Diffusion / Flux and want conversational image generation in their agent chat. |
 | **[Blender MCP](https://github.com/ahujasid/blender-mcp)** | Controls Blender via natural language to generate 3D primitives, apply materials, adjust lighting, and trigger renders. | Powerful for 3D illustrators and motion designers wanting procedural scene setups. |
+| **[CADground](https://github.com/flatlogic/cadground)** | Lets AI agents inspect scanned rooms, measure geometry and reconstruct editable CAD through a local 3D workspace. | **When to use:** Designers working from real scans. **When to skip:** Instant text-to-mesh or remote-only workflows. Requires Node.js 24 and the running browser workspace; agent model access is separate. |
+| **[Canva MCP](https://github.com/modelcontextprotocol/servers)** | Connects AI agents to Canva to create, edit, and export graphics, manage brand kits, and draft assets. | Great for freelancers doing high-volume social/content design who want AI to draft initial visual templates. |
 | **[Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare)** | Manage Workers, KV, R2 asset storage, and DNS via natural language. | Useful once you are hosting client assets, portfolios, or landing pages. Slight learning curve if you come purely from a design background. |
+| **[ComfyUI / Stable Diffusion MCP](https://github.com/yannick-cw/comfyui-mcp)** | Triggers local or remote ComfyUI workflows, generating AI imagery, upscaling, and background removal on command. | Best for visual creators who already use Stable Diffusion / Flux and want conversational image generation in their agent chat. |
+| **[Figma MCP](https://github.com/GLips/Figma-Context-MCP)** | Lets AI read Figma files, extract design tokens/components, generate code from design frames, and inspect layouts. | **Must-have for UI/UX designers:** Closes the design-to-code gap without manual handoff specs. |
 
 ---
 
