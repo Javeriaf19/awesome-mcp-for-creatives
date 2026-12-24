@@ -1,72 +1,169 @@
-<p align="center"><img src="assets/social-preview.png" alt="Yuzu OS — The Open-Source AI Operating System for Creative Studios" width="100%" /></p>
+<div align="center">
 
-<h1 align="center">Yuzu OS</h1>
+<img src="assets/social-preview.png" alt="Yuzu OS — The Open-Source AI Operating System for Creative Studios" width="100%" />
+<br/><br/>
+
+# Yuzu OS
+### The Open-Source AI Operating System for Creative Studios, Designers & Solo Founders
+
+**Creator & Maintainer**: [Javeria Farhan](https://www.javeriafarhan.me)  
+**Architecture**: Model Context Protocol (MCP) + Open Agent Skills Standard (`SKILL.md`) + Human-in-the-Loop Security  
+**License**: MIT Open Source (Open-Core Foundation for Yuzu Cloud)  
 
 <p align="center">
-  <strong>The open-source AI operating system for creative studios, designers, video editors, and solo founders.</strong><br />
-  Plug-and-play MCP tool stacks, production Agent Skills (<code>SKILL.md</code>), and safe client operations — with zero dev-infra bloat.
+  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Compatible-111318?style=for-the-badge" alt="MCP Compatible" /></a>
+  <a href="skills/README.md"><img src="https://img.shields.io/badge/Agent_Skills-6_Modules-F5C542?style=for-the-badge&labelColor=111318" alt="Agent Skills" /></a>
+  <a href="stacks/README.md"><img src="https://img.shields.io/badge/Starter_Stacks-4_Configs-111318?style=for-the-badge" alt="Starter Stacks" /></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge&labelColor=111318" alt="License: MIT" /></a>
 </p>
 
 <p align="center">
-  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Compatible-111318?style=flat-square&logoColor=white" alt="MCP Compatible" /></a>
-  <a href="skills/README.md"><img src="https://img.shields.io/badge/Agent_Skills-6_Modules-F5C542?style=flat-square&labelColor=111318" alt="Agent Skills" /></a>
-  <a href="stacks/README.md"><img src="https://img.shields.io/badge/Starter_Stacks-4_Ready_Configs-111318?style=flat-square" alt="Starter Stacks" /></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-111318?style=flat-square" alt="MIT License" /></a>
-  <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-Welcome-10B981?style=flat-square&labelColor=111318" alt="PRs Welcome" /></a>
+  <a href="#1-executive-summary-new-to-ai-agents-read-this-first"><strong>OVERVIEW</strong></a> |
+  <a href="#2-real-life-scenario-tuesday-1130-pm-with-4-active-clients"><strong>THE STORY</strong></a> |
+  <a href="#3-system-architecture--safety-pipeline"><strong>ARCHITECTURE</strong></a> |
+  <a href="stacks/README.md"><strong>STACKS</strong></a> |
+  <a href="skills/README.md"><strong>SKILLS</strong></a> |
+  <a href="#8-open-core-business-model--yuzu-cloud-saas-roadmap"><strong>SAAS ROADMAP</strong></a> |
+  <a href="CONTRIBUTING.md"><strong>CONTRIBUTING</strong></a> |
+  <a href="LICENSE"><strong>LICENSE</strong></a>
 </p>
 
----
+| Layer | What You Get Today | Compatible Clients | Direct Access |
+| :--- | :--- | :--- | :--- |
+| **MCP Starter Stacks** | 4 copy-paste JSON configs (Design, Video, 3D, Solo Studio) | Claude Code, Cursor, Codex, Antigravity, Windsurf | [`/stacks/`](./stacks/README.md) |
+| **Production Agent Skills** | 6 sanitized `SKILL.md` playbooks (Anti-Slop QA, Brand, SOW, Reels, HITL) | Any Agent Skills / Markdown-capable AI client | [`/skills/`](./skills/README.md) |
+| **Curated MCP Directory** | 25+ vetted creative, freelance & media MCP servers (zero infra bloat) | Open Model Context Protocol (MCP) | [Jump to Directory](#7-curated-creative-mcp-server-directory) |
+| **Custom Setup & Yuzu Cloud** | Private agency backend builds & early access to hosted SaaS | Studios, Agencies & Solo Founders | [`javeriafarhan.me`](https://www.javeriafarhan.me) |
 
-## New to AI Agents? Read This in 30 Seconds
-
-Most AI tools give you a blank chat box and generic output. **Yuzu OS** turns your AI assistant (Claude Code, Codex, Cursor, Antigravity, or Windsurf) into a **structured creative studio backend** using two simple building blocks:
-
-1. **MCP Stacks (`/stacks/`) — Give Your AI Hands:** Instead of copy-pasting between apps, MCP (Model Context Protocol) lets your AI connect directly to **Figma, Canva, Blender, Gmail, Notion, Google Drive, and FFmpeg**. Pick one JSON file for your role and connect in 60 seconds.
-2. **Agent Skills (`/skills/`) — Give Your AI Taste & Safety Rules:** Skills are plain Markdown playbooks (`SKILL.md`) that stop AI from shipping generic "AI slop" designs, teach it how to write real proposals & SOWs, and block it from ever sending an email or deleting a file without your explicit approval.
-
-> **No coding degree required.** If you can copy-paste a file into a folder, you can run Yuzu OS today.
-
----
-
-## Why Creative Studios & Solo Founders Use Yuzu OS
-
-* **Ship Client-Ready Craft, Not Generic AI Output:** Built-in Anti-AI-Slop visual audits, WCAG 2.1 AA contrast checks, and editorial storytelling rules.
-* **Cut Admin Hours Without Hiring Early:** Automate inbox triage, discovery-to-proposal drafting, asset organization, and batch video prep while keeping a human approval gate on every external action.
-* **Zero Dev-Infra Bloat:** Curated strictly for creative work — no Kubernetes, no complex cloud setup, and honest *"when to use / when to skip"* notes on every tool.
-* **Built to Scale:** Free and MIT-licensed as an open-source core today, evolving into **Yuzu Cloud** for creative agencies and freelance teams.
-
----
-
-## Quick Start (3 Simple Steps)
-
-1. **Pick Your Role Stack:** Open [`/stacks/`](./stacks/README.md) and copy the JSON config that matches your work (Brand Designer, Video Editor, 3D/Creative Tech, or Solo Studio).
-2. **Drop In Your Skills:** Copy any folder from [`/skills/`](./skills/README.md) into `.claude/skills/`, `~/.gemini/config/skills/`, or your AI editor's rules folder.
-3. **Run Your First Studio Workflow:** Ask your AI to audit a landing page with `anti-ai-slop-design-audit`, draft a 3-tier client proposal with `creative-client-proposal-sow`, or plan a 45-second Reel with `short-form-video-pacing`.
+</div>
 
 ---
 
 ## Table of Contents
 
-- [01. Copy-Paste Starter Stacks (`/stacks/`)](#01-copy-paste-starter-stacks)
-- [02. Production Creative Agent Skills (`/skills/`)](#02-production-creative-agent-skills)
-- [03. Curated Creative MCP Directory](#03-curated-creative-mcp-directory)
-  - [Design & Creative Tools](#design--creative-tools)
-  - [Client & Freelance Ops](#client--freelance-ops)
-  - [Content, Media & Social](#content-media--social)
-  - [Docs, Files & Knowledge Base](#docs-files--knowledge-base)
-  - [Search & Inspiration Research](#search--inspiration-research)
-  - [Dev Tools (for Designers & Builders)](#dev-tools-for-designers--builders)
-  - [Official & Reference Servers](#official--reference-servers)
-- [04. Open-Source Core vs. Yuzu Cloud Roadmap](#04-open-source-core-vs-yuzu-cloud-roadmap)
-- [05. Best Practices (Rule of 5-6)](#05-best-practices-rule-of-5-6)
-- [06. Custom Studio Setup, Early Access & Sponsorship](#06-custom-studio-setup-early-access--sponsorship)
-- [07. Contributing & License](#07-contributing--license)
+- [1. Executive Summary (New to AI Agents? Read This First)](#1-executive-summary-new-to-ai-agents-read-this-first)
+- [2. Real-Life Scenario: Tuesday 11:30 PM With 4 Active Clients](#2-real-life-scenario-tuesday-1130-pm-with-4-active-clients)
+- [3. System Architecture & Safety Pipeline](#3-system-architecture--safety-pipeline)
+- [4. Quick Start: Run Yuzu OS in 3 Simple Steps](#4-quick-start-run-yuzu-os-in-3-simple-steps)
+- [5. Copy-Paste Starter Stacks (`/stacks/`)](#5-copy-paste-starter-stacks)
+- [6. Production Creative Agent Skills (`/skills/`)](#6-production-creative-agent-skills)
+- [7. Curated Creative MCP Server Directory](#7-curated-creative-mcp-server-directory)
+  - [7.1 Design & Creative Tools](#71-design--creative-tools)
+  - [7.2 Client & Freelance Ops](#72-client--freelance-ops)
+  - [7.3 Content, Media & Social](#73-content-media--social)
+  - [7.4 Docs, Files & Knowledge Base](#74-docs-files--knowledge-base)
+  - [7.5 Search & Inspiration Research](#75-search--inspiration-research)
+  - [7.6 Dev Tools (for Designers & Builders)](#76-dev-tools-for-designers--builders)
+  - [7.7 Official & Reference Servers](#77-official--reference-servers)
+- [8. Open-Core Business Model & Yuzu Cloud SaaS Roadmap](#8-open-core-business-model--yuzu-cloud-saas-roadmap)
+- [9. Security, Privacy & The "Lethal Trifecta" Rule](#9-security-privacy--the-lethal-trifecta-rule)
+- [10. Custom Studio Setup, Early Access & Sponsorship](#10-custom-studio-setup-early-access--sponsorship)
+- [11. Contributing, License & Creator](#11-contributing-license--creator)
 
 ---
 
-## 01. Copy-Paste Starter Stacks
+## 1. Executive Summary (New to AI Agents? Read This First)
 
-Skip configuration guesswork. Grab a ready-to-use JSON config from [`/stacks/`](./stacks/README.md) and add your API keys as environment variables:
+Most creative founders, designers, and video editors already use AI every day — yet they are still drowning in tab-switching, messy client emails, scope creep, and generic "AI-looking" outputs that take longer to fix than to make from scratch.
+
+Why? Because **raw AI chat is blind to your tools and has zero taste.**
+
+Existing Model Context Protocol (MCP) lists are built by backend engineers for backend engineers (Kubernetes clusters, enterprise SQL warehouses, DevOps pipelines). Creative studios do not need 500 server links. They need **one clean, trustworthy studio backend** that connects their actual tools and enforces real craft.
+
+**If you are completely new to AI agents, here is Yuzu OS in plain English:**
+
+* **MCP Stacks (`/stacks/`) give your AI hands.** Instead of copying and pasting between 7 open tabs, MCP lets your AI talk directly to **Figma, Canva, Blender, Gmail, Notion, Google Drive, and FFmpeg**. You pick one ready-made JSON config for your role and connect in 60 seconds.
+* **Agent Skills (`/skills/`) give your AI taste, pricing sense, and brakes.** Skills are simple Markdown instruction files (`SKILL.md`) that teach your AI how to audit generic AI slop, build WCAG-safe brand systems, write protective 3-tier client proposals, pace 45-second Reels, and **stop before sending any external email or touching a live client file without your approval.**
+
+> **Zero coding degree required.** If you can copy a file into a folder, you can run Yuzu OS today.
+
+<p align="center">
+  <img src="assets/yuzu-before-after.png" alt="Before Yuzu OS vs With Yuzu OS Operational Comparison" width="100%" />
+</p>
+<p align="center">
+  <em>Figure 1: Operational Shift — Moving from fragmented AI chat, copy-paste admin, and generic outputs to a lean, protected Yuzu OS studio backend.</em>
+</p>
+
+---
+
+## 2. Real-Life Scenario: Tuesday 11:30 PM With 4 Active Clients
+
+To understand why creative freelancers and boutique agencies hit a ceiling — even when they have plenty of talent — look at an ordinary week in a solo creative studio:
+
+### The Situation
+It is 11:30 PM on a Tuesday. **Aisha**, a solo brand designer and creative technologist, is juggling 4 active client projects:
+- **Client A** just emailed 6 scattered feedback notes on a landing page redesign.
+- **Client B** had a 30-minute discovery call this morning and is waiting on a custom proposal + Scope of Work before paying a deposit.
+- **Client C** needs 3 short-form Reels cut and captioned for a morning launch.
+- **Client D** wants a brand guidelines refresh with clean web tokens for their developer.
+
+### The Hidden Bottleneck (Where Revenue Leaks)
+1. **Context-Switching Tax:** Aisha spends **14+ hours every week** copying notes from Gmail to Notion, hunting assets in Google Drive, rewriting proposals from scratch, and formatting decks instead of doing high-value creative direction.
+2. **The Generic AI Trap:** When she asks a raw AI chat to help, it hands back generic purple SaaS gradients, robotic buzzwords (*"elevate your digital landscape"*), and a weak proposal with zero revision caps — leaving her exposed to endless unpaid revisions.
+3. **Automation Anxiety:** She refuses to wire up aggressive "autonomous" bots because one hallucinated email to a paying client or one leaked asset between Client A and Client B could destroy her reputation overnight.
+
+### The Yuzu OS Intervention
+With **Yuzu OS** running behind her creative workspace:
+1. **Discovery-to-Proposal in 4 Minutes:** Gmail + Notion MCP pull Client B's call notes, and `creative-client-proposal-sow` drafts a 3-tier value-based proposal complete with `50/50` milestones, a `2-round` revision cap, and IP-transfer-on-final-payment terms.
+2. **Pre-Ship Craft Gate:** Before Client A's landing page goes out, `anti-ai-slop-design-audit` flags low-contrast buttons, centered-card monotony, and mobile viewport crowding so every deliverable looks genuinely senior-designed.
+3. **Strict Human-in-the-Loop Firewall:** `solo-agency-hitl-ops` lets the AI read briefs, organize files, and draft every reply automatically — then **hard-stops** and displays the exact message for Aisha's 1-click approval before anything ever leaves her inbox.
+
+| Studio Metric | Raw AI Chat + Manual Tabs | With Yuzu OS Studio Backend |
+| :--- | :--- | :--- |
+| **Weekly Admin & Proposal Prep** | 14+ hours/week | ~3–4 hours/week (drafted & structured automatically) |
+| **Visual & Copy Quality Floor** | Inconsistent generic AI templates | Enforced Anti-AI-Slop + WCAG 2.1 AA + Human Voice rules |
+| **Scope Creep & Unpaid Revisions** | Frequent (vague deliverables) | Blocked upfront via 3-tier SOWs & explicit revision caps |
+| **Client Data & Email Safety** | High risk or zero automation | Safe Reads + Local Drafts + Mandatory HITL Approval Gate |
+| **Billable Capacity** | Capped by manual busywork | Freed to take higher-ticket retainers or scale a small team |
+
+---
+
+## 3. System Architecture & Safety Pipeline
+
+Yuzu OS is built on a **4-stage deterministic studio pipeline**. Instead of letting an LLM improvise blindly with live tools, every request passes through structured tool stacks, craft skills, and a security firewall before reaching a client.
+
+<p align="center">
+  <img src="assets/yuzu-architecture.png" alt="Yuzu OS 4-Stage Studio Architecture and HITL Pipeline" width="100%" />
+</p>
+<p align="center">
+  <em>Figure 2: Yuzu OS Architecture — Separating MCP tool access (Hands), SKILL.md playbooks (Taste & Standards), and the HITL Safety Gate (Brakes) before shipping client deliverables.</em>
+</p>
+
+```mermaid
+flowchart LR
+    A["Incoming Brief<br/>(Gmail / Drive / Notion)"] --> B["Stage 1: Connect<br/>MCP Starter Stack<br/>(Read-Only)"]
+    B --> C["Stage 2: Direct<br/>Production SKILL.md<br/>(Craft + SOW + QA)"]
+    C --> D{"Stage 3: Protect<br/>HITL Safety Gate<br/>(Human Approval)"}
+    D -->|"Approved"| E["Stage 4: Ship<br/>Client Deliverable / Send"]
+    D -->|"Revise"| C
+```
+
+---
+
+## 4. Quick Start: Run Yuzu OS in 3 Simple Steps
+
+You do not need to install everything in this repository. Follow the **Rule of 5–6** and start lean:
+
+### Step 1 — Pick Your Role Stack (`/stacks/`)
+Open [`/stacks/`](./stacks/README.md) and copy the single JSON config that fits your workflow into your AI client (Claude Desktop, Cursor, Antigravity, or Codex). Replace the placeholder keys with your own environment variables.
+
+### Step 2 — Drop In Your Skills (`/skills/`)
+Copy the [`/skills/`](./skills/README.md) folders into your agent's skills directory:
+- **Claude Code / Codex:** `.claude/skills/<skill-name>/SKILL.md`
+- **Antigravity:** `~/.gemini/config/skills/<skill-name>/SKILL.md`
+- **Cursor / Windsurf:** `.cursor/rules/` or project rules
+
+### Step 3 — Run Your First Production Workflow
+Try any of these immediately in your AI chat:
+- *"Run `anti-ai-slop-design-audit` on my landing page and list every critical fix."*
+- *"Use `creative-client-proposal-sow` to turn these discovery notes into a 3-tier proposal with revision caps."*
+- *"Plan a 45-second product Reel using `short-form-video-pacing` with `-14 LUFS` audio targets."*
+
+---
+
+## 5. Copy-Paste Starter Stacks
+
+Skip configuration guesswork. Grab a ready-to-use JSON config from [`/stacks/`](./stacks/README.md):
 
 | Role | Config File | Included MCP Servers | Best For |
 | :--- | :--- | :--- | :--- |
@@ -77,26 +174,26 @@ Skip configuration guesswork. Grab a ready-to-use JSON config from [`/stacks/`](
 
 ---
 
-## 02. Production Creative Agent Skills
+## 6. Production Creative Agent Skills
 
-MCP servers connect your tools; **Skills (`SKILL.md`)** enforce studio standards, pricing protection, and security. Browse [`/skills/`](./skills/README.md):
+Every module in [`/skills/`](./skills/README.md) follows the open Agent Skills format (`SKILL.md` with clean YAML frontmatter) and is 100% sanitized for public or agency use:
 
-| Skill | Module | Best Paired With | What It Does |
+| Skill | Module | Best Paired With | What It Enforces |
 | :--- | :--- | :--- | :--- |
-| **Anti-AI-Slop Design Audit** | [`anti-ai-slop-design-audit`](./skills/anti-ai-slop-design-audit/SKILL.md) | Figma, Playwright | Catches generic AI gradients, weak hierarchy, and WCAG AA contrast failures before shipping. |
-| **Brand Identity System** | [`brand-identity-system`](./skills/brand-identity-system/SKILL.md) | Figma, Filesystem | Turns founder briefs into WCAG-verified color tokens, typography scales, and logo stress tests. |
-| **Creative Proposal & SOW** | [`creative-client-proposal-sow`](./skills/creative-client-proposal-sow/SKILL.md) | Gmail, Notion, Drive | Converts discovery notes into 3-tier proposals with revision caps, milestones, and IP clauses. |
-| **Editorial Carousel & Hooks** | [`editorial-carousel-and-hooks`](./skills/editorial-carousel-and-hooks/SKILL.md) | Canva, Notion, Exa | 6-stage visual narrative spine, 4 hook mistake checks, and human-voice copy filters. |
-| **Short-Form Video Pacing** | [`short-form-video-pacing`](./skills/short-form-video-pacing/SKILL.md) | FFmpeg, ElevenLabs | 0-3s retention hooks, beat timing, safe-zone captions, sparse SFX, and `-14 LUFS` mix targets. |
-| **Solo Studio HITL Ops** | [`solo-agency-hitl-ops`](./skills/solo-agency-hitl-ops/SKILL.md) | Gmail, Calendar, Notion | Human-in-the-Loop approval checkpoints and OWASP Agentic Security for solo creative studios. |
+| **Anti-AI-Slop Design Audit** | [`anti-ai-slop-design-audit`](./skills/anti-ai-slop-design-audit/SKILL.md) | Figma, Playwright | Catches generic AI gradients, weak hierarchy, fake stats, and WCAG 2.1 AA contrast failures before shipping. |
+| **Brand Identity System** | [`brand-identity-system`](./skills/brand-identity-system/SKILL.md) | Figma, Filesystem | Turns founder briefs into 60/30/10 WCAG-verified color tokens, typography scales, and 16px/1-color logo stress tests. |
+| **Creative Proposal & SOW** | [`creative-client-proposal-sow`](./skills/creative-client-proposal-sow/SKILL.md) | Gmail, Notion, Drive | Converts discovery notes into 3-tier value proposals with revision caps, milestones, delay clauses, and IP transfer terms. |
+| **Editorial Carousel & Hooks** | [`editorial-carousel-and-hooks`](./skills/editorial-carousel-and-hooks/SKILL.md) | Canva, Notion, Exa | 6-stage visual narrative spine, 4 hook mistake checks, `1+1=3` text-visual asymmetry, and human-voice copy filters. |
+| **Short-Form Video Pacing** | [`short-form-video-pacing`](./skills/short-form-video-pacing/SKILL.md) | FFmpeg, ElevenLabs | 0-3s visual retention hooks, beat timing, safe-zone captions, sparse editorial SFX, and `-14 LUFS` mix targets. |
+| **Solo Studio HITL Ops** | [`solo-agency-hitl-ops`](./skills/solo-agency-hitl-ops/SKILL.md) | Gmail, Calendar, Notion | Lethal Trifecta defense, Read vs. Write approval matrix, prompt-injection isolation, and low-burnout weekly ops. |
 
 ---
 
-## 03. Curated Creative MCP Directory
+## 7. Curated Creative MCP Server Directory
 
-Every server below is filtered for real creative and freelance workflows, with honest notes on when to use it and when to skip it.
+Every server below is vetted for real creative, freelance, and solo-studio workflows — with honest notes on when to use it and when to skip it.
 
-### Design & Creative Tools
+### 7.1 Design & Creative Tools
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
@@ -106,7 +203,7 @@ Every server below is filtered for real creative and freelance workflows, with h
 | **[Blender MCP](https://github.com/ahujasid/blender-mcp)** | Controls Blender via natural language to build 3D scenes, apply materials, light shots, and render. | Powerful for 3D illustrators and motion designers building procedural scenes. |
 | **[Cloudflare MCP](https://github.com/cloudflare/mcp-server-cloudflare)** | Manage Workers, KV, R2 asset storage, and DNS via natural language. | Useful once hosting client portfolios or landing pages; skip if you only deliver static design files. |
 
-### Client & Freelance Ops
+### 7.2 Client & Freelance Ops
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
@@ -116,7 +213,7 @@ Every server below is filtered for real creative and freelance workflows, with h
 | **[Stripe MCP](https://github.com/stripe/agent-toolkit)** | Query payments, customer invoices, and subscription status via natural language. | Only connect once you invoice clients directly through Stripe; otherwise skip. |
 | **[Airtable MCP](https://github.com/domdomegg/airtable-mcp)** | Read, update, and search Airtable bases for client CRM and project tracking. | Ideal if your studio pipeline or client portal already lives in Airtable. |
 
-### Content, Media & Social
+### 7.3 Content, Media & Social
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
@@ -124,7 +221,7 @@ Every server below is filtered for real creative and freelance workflows, with h
 | **[Notion MCP](https://github.com/suekou/mcp-notion-server)** | Read and write Notion databases, content calendars, project trackers, and moodboards. | Completes the studio loop if your roadmaps and deliverables live in Notion. |
 | **[Media Toolkit / FFmpeg MCP](https://github.com/modelcontextprotocol/servers)** | Slice videos, convert formats, compress assets, and extract audio locally. | A lifesaver for video editors and motion designers needing fast batch media transforms. |
 
-### Docs, Files & Knowledge Base
+### 7.4 Docs, Files & Knowledge Base
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
@@ -132,7 +229,7 @@ Every server below is filtered for real creative and freelance workflows, with h
 | **[Fetch MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch)** *(Official)* | Fetches web pages and converts them to clean Markdown. | Lightweight alternative to browser automation when summarizing articles or competitor copy. |
 | **[Obsidian MCP](https://github.com/calclavia/mcp-obsidian)** | Read/write access to your local Obsidian Markdown vault and notes. | Ideal for founders using Obsidian as a creative second brain. |
 
-### Search & Inspiration Research
+### 7.5 Search & Inspiration Research
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
@@ -140,7 +237,7 @@ Every server below is filtered for real creative and freelance workflows, with h
 | **[Tavily MCP](https://github.com/tavily-ai/tavily-mcp)** | Search engine built for AI agents that returns pre-summarized, citation-backed facts. | Better than raw search when researching client industries or competitors. |
 | **[Exa MCP](https://github.com/exa-labs/exa-mcp-server)** | Semantic search (*"Find pages conceptually similar to this"*). | Unmatched for finding design inspiration, case studies, and visual references. |
 
-### Dev Tools (for Designers & Builders)
+### 7.6 Dev Tools (for Designers & Builders)
 
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
@@ -149,7 +246,7 @@ Every server below is filtered for real creative and freelance workflows, with h
 | **[Git MCP](https://github.com/modelcontextprotocol/servers/tree/main/src/git)** *(Official)* | Read, diff, and manage local Git repositories. | Pairs with GitHub MCP for safe versioned edits. |
 | **[Glide MCP](https://github.com/SrivarsanK/Glide)** | Local-first visual UI editor for React, Next.js, Vue, Svelte & Astro with 18 MCP tools and AST write-back. | Built for design engineers inspecting and editing live UI while syncing real source diffs. |
 
-### Official & Reference Servers
+### 7.7 Official & Reference Servers
 
 Baseline servers maintained by the **[Model Context Protocol](https://github.com/modelcontextprotocol/servers)** team:
 * **[Filesystem](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)** — Scoped local directory read/write.
@@ -161,44 +258,41 @@ Baseline servers maintained by the **[Model Context Protocol](https://github.com
 
 ---
 
-## 04. Open-Source Core vs. Yuzu Cloud Roadmap
+## 8. Open-Core Business Model & Yuzu Cloud SaaS Roadmap
 
-Yuzu OS follows an **open-core** model: the curated MCP stacks, directory, and core `SKILL.md` playbooks stay free and MIT-licensed forever.
+Yuzu OS is built as a **transparent open-core product**. The starter stacks, curated directory, and core creative `SKILL.md` modules stay **free and MIT-licensed forever** — while **Yuzu Cloud** will package zero-config setup, OAuth security, and team governance into a hosted SaaS platform for solo founders and creative agencies.
 
-| Capability | Yuzu OS Core (Open Source · Free) | Yuzu Cloud (Upcoming SaaS) |
-| :--- | :--- | :--- |
-| **MCP Starter Stacks (`/stacks/`)** | 4 role-based JSON configs | 1-click visual stack builder & OAuth vault |
-| **Production Creative Skills (`/skills/`)** | 6 MIT-licensed `SKILL.md` modules | Custom brand-kit skill generator & team versioning |
-| **Client Ops Safety (HITL)** | Markdown guardrails & checklist | WhatsApp / Slack 1-tap approval queue before sends |
-| **Multi-Client Isolation** | Manual workspace folders | Isolated client workspaces with automated QA gates |
-
----
-
-## 05. Best Practices (Rule of 5-6)
-
-1. **Keep it lean (5–6 servers max):** Connecting too many MCP servers bloats your AI's context window and degrades tool accuracy.
-2. **Start with your biggest bottleneck:** Automate the single repetitive task that drains the most hours first (client proposals, inbox triage, or Figma token handoff).
-3. **Never hardcode API keys:** Keep secrets in local environment variables — never commit keys to public repos.
-4. **Always keep a human in the loop:** Let AI read, research, and draft automatically, but always approve external client emails, posts, and file-sharing changes yourself.
+<p align="center">
+  <img src="assets/yuzu-cloud-roadmap.png" alt="Yuzu OS Open-Core to Yuzu Cloud SaaS Roadmap" width="100%" />
+</p>
+<p align="center">
+  <em>Figure 3: Open-Core Product Trajectory — Free MIT-licensed Yuzu OS Core today, scaling into Yuzu Cloud Pro for solo founders and Yuzu Studio Teams for creative agencies.</em>
+</p>
 
 ---
 
-## 06. Custom Studio Setup, Early Access & Sponsorship
+## 9. Security, Privacy & The "Lethal Trifecta" Rule
 
-* **Need a Custom AI Creative Backend Now?** Want a private Yuzu OS setup, custom Design Engineering system, brand identity, or automated studio workflow built for your team? View work at **[javeriafarhan.me](https://www.javeriafarhan.me)** or email **javeriafarhan19@gmail.com** with subject `Yuzu OS Setup`.
-* **Yuzu Cloud Early Access:** Star and Watch this repo to get notified when the hosted SaaS beta opens.
-* **Support Open-Source Curation:** Drop a Star, share Yuzu OS with a designer or founder, or support ongoing development via the GitHub Sponsor button.
+Giving an AI agent access to your studio inbox and Drive requires discipline. Yuzu OS enforces four non-negotiable operational rules:
 
----
-
-## 07. Contributing & License
-
-Contributions are welcome — whether it is a battle-tested creative MCP server, a new role config in `/stacks/`, or a sanitized `SKILL.md` playbook in `/skills/`. Read **[CONTRIBUTING.md](CONTRIBUTING.md)** before opening a PR.
-
-Licensed under the **[MIT License](LICENSE)**.
+1. **Break the Lethal Trifecta:** Never combine *(a) private client data* + *(b) untrusted external input (emails, PDFs, scraped pages)* + *(c) unapproved external writes* in a single autonomous loop. Always insert a Human-in-the-Loop checkpoint before step (c).
+2. **Keep the Stack Lean (Rule of 5–6):** Never attach more than 5–6 MCP servers simultaneously — bloated tool schemas slow down models and cause mis-triggered calls.
+3. **Zero Hardcoded Secrets:** Store all API keys in local environment variables or an encrypted vault; never commit `.env` files or tokens into Git.
+4. **Strict Client Isolation:** Keep separate folders and context windows per client so metrics, pricing, and brand assets never cross-contaminate.
 
 ---
 
-<div align="center">
-  <sub>Built and maintained by <a href="https://github.com/Javeriaf19">Javeria Farhan</a> · <a href="https://www.javeriafarhan.me">javeriafarhan.me</a></sub>
-</div>
+## 10. Custom Studio Setup, Early Access & Sponsorship
+
+* **Done-For-You Studio Backend & Design Engineering:** Want a private Yuzu OS backend, custom brand system, high-converting website, or automated creative workflow built for your studio or startup? View work at **[javeriafarhan.me](https://www.javeriafarhan.me)** or email **javeriafarhan19@gmail.com** with subject `Yuzu OS Setup`.
+* **Yuzu Cloud SaaS Early Access:** **Star** and **Watch** this repository to get first access when the hosted beta launches.
+* **Sponsor Open-Source Development:** Support ongoing curation and new creative skills via the GitHub **Sponsor** button.
+
+---
+
+## 11. Contributing, License & Creator
+
+Contributions are welcome — whether it is a vetted creative MCP server, a new role config in `/stacks/`, or a sanitized `SKILL.md` playbook in `/skills/`. Read **[CONTRIBUTING.md](CONTRIBUTING.md)** before opening a Pull Request.
+
+* **License:** [MIT License](LICENSE) — free to use, fork, and adapt.
+* **Creator & Lead Architect:** **[Javeria Farhan](https://github.com/Javeriaf19)** — Design Engineer & Creative Technologist ([Portfolio](https://www.javeriafarhan.me) · [LinkedIn](https://www.linkedin.com/in/javeriafarhan) · [Behance](https://www.behance.net/javeriafarhan1))
