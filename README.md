@@ -7,7 +7,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-> **A curated, quality-filtered directory of Model Context Protocol (MCP) servers** — built for designers, freelancers, indie builders, video creators, and solo founders who just want to know: *"Which 5 servers should I actually connect first?"*
+> **A curated, quality-filtered directory of Model Context Protocol (MCP) servers, copy-paste starter stacks, and production Agent Skills (`SKILL.md`)** — built for designers, creative directors, freelancers, video creators, and solo studio founders.
 
 ---
 
@@ -28,6 +28,8 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 
 ## Table of Contents
 
+- [Copy-Paste Starter Stacks (`/stacks/`)](#copy-paste-starter-stacks)
+- [Production Creative Agent Skills (`/skills/`)](#production-creative-agent-skills)
 - [Design & Creative Tools](#design--creative-tools)
 - [Client & Freelance Ops](#client--freelance-ops)
 - [Content, Media & Social](#content-media--social)
@@ -35,9 +37,10 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 - [Search & Inspiration Research](#search--inspiration-research)
 - [Dev Tools (for Designers & Builders)](#dev-tools-for-designers--builders)
 - [Official & Reference Servers](#official--reference-servers)
-- [Quick Start: Recommended 5-Server Stacks](#copy-paste-starter-stacks)
+- [Quick Start: Recommended 5-Server Stacks](#quick-start-recommended-5-server-stacks)
 - [How to Use This List & Best Practices](#how-to-use-this-list--best-practices)
 - [Contributing](#contributing)
+- [Custom Creative AI Systems & Sponsorship](#custom-creative-ai-systems--sponsorship)
 - [License](#license)
 
 ---
@@ -52,6 +55,21 @@ Skip configuration guesswork — grab a ready-to-use JSON config from [`/stacks/
 | **Video Editor & Reels** | [`stacks/video-editor.json`](./stacks/video-editor.json) | FFmpeg · ElevenLabs · Local Filesystem |
 | **3D & Creative Tech** | [`stacks/3d-creative-tech.json`](./stacks/3d-creative-tech.json) | Blender · Figma · Playwright |
 | **Solo Studio / Agency** | [`stacks/solo-founder-agency.json`](./stacks/solo-founder-agency.json) | Notion · GitHub · Local Filesystem |
+
+---
+
+## Production Creative Agent Skills
+
+MCP servers connect your tools; **Skills (`SKILL.md`)** teach your agent *craft, standards, and safety*. Drop any module from [`/skills/`](./skills/README.md) into **Claude Code, Codex, Cursor, Antigravity, or Windsurf**:
+
+| Skill | Module | Best Paired With | What It Enforces |
+| :--- | :--- | :--- | :--- |
+| **Anti-AI-Slop Design Audit** | [`anti-ai-slop-design-audit`](./skills/anti-ai-slop-design-audit/SKILL.md) | Figma, Playwright | Catches generic AI gradients, weak hierarchy, and WCAG AA contrast bugs before shipping. |
+| **Brand Identity System** | [`brand-identity-system`](./skills/brand-identity-system/SKILL.md) | Figma, Filesystem | Turns founder briefs into WCAG-verified color tokens, typography scales, and logo stress tests. |
+| **Creative Proposal & SOW** | [`creative-client-proposal-sow`](./skills/creative-client-proposal-sow/SKILL.md) | Gmail, Notion, Drive | Structures 3-tier proposals with revision caps, milestones, and IP transfer terms. |
+| **Editorial Carousel & Hooks** | [`editorial-carousel-and-hooks`](./skills/editorial-carousel-and-hooks/SKILL.md) | Canva, Notion, Exa | 6-stage visual narrative spine, 4 hook mistake checks, and human-voice copy filters. |
+| **Short-Form Video Pacing** | [`short-form-video-pacing`](./skills/short-form-video-pacing/SKILL.md) | FFmpeg, ElevenLabs | 0-3s retention hooks, beat timing, sparse editorial SFX, and `-14 LUFS` mix targets. |
+| **Solo Studio HITL Ops** | [`solo-agency-hitl-ops`](./skills/solo-agency-hitl-ops/SKILL.md) | Gmail, Calendar, Notion | Human-in-the-Loop approval gates and OWASP Agentic Security for solo creative studios. |
 
 ---
 ## Design & Creative Tools
@@ -121,7 +139,7 @@ Skip configuration guesswork — grab a ready-to-use JSON config from [`/stacks/
 
 ---
 
-## ️ Official & Reference Servers
+## Official & Reference Servers
 
 Maintained directly by the **[Model Context Protocol](https://github.com/modelcontextprotocol/servers)** steering group as battle-tested baseline servers:
 
@@ -152,7 +170,7 @@ Don't overload your AI client. Start with one of these battle-tested stacks:
 4. **Filesystem MCP** (Local proposal and deliverable management)
 5. **Tavily MCP** (Quick client discovery & industry research)
 
-### ️ The Content Creator / Marketer Stack
+### The Content Creator / Marketer Stack
 1. **Notion MCP** (Content calendar & draft database)
 2. **Canva MCP** or **ComfyUI MCP** (Generate and adapt graphic assets)
 3. **Zapier MCP** (Publish to social channels & trigger alerts)
@@ -184,6 +202,15 @@ Please read our **[Contributing Guidelines](CONTRIBUTING.md)** before submitting
 
 ---
 
+## Custom Creative AI Systems & Sponsorship
+
+This directory, starter stacks, and creative agent skills are free and MIT-licensed for the community.
+
+- **For Founders & Creative Teams:** Need a custom Design Engineering system, brand identity, high-converting web build, or a private AI Creative Studio OS tailored to your team's workflow? View case studies at **[javeriafarhan.me](https://www.javeriafarhan.me)** or reach out at **javeriafarhan19@gmail.com**.
+- **Support the Repo:** Star the repository, share it with a designer/builder friend, or sponsor ongoing curation via the GitHub Sponsor button.
+
+---
+
 ## License
 
 This repository is licensed under the [MIT License](LICENSE). Feel free to use, fork, and remix!
@@ -191,5 +218,5 @@ This repository is licensed under the [MIT License](LICENSE). Feel free to use, 
 ---
 
 <div align="center">
- <sub>Curated with ️ by <a href="https://github.com/Javeriaf19">Javeria Farhan</a> and the open-source community.</sub>
+ <sub>Curated by <a href="https://github.com/Javeriaf19">Javeria Farhan</a> and the open-source community.</sub>
 </div>
