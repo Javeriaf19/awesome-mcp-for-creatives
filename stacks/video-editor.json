@@ -1,0 +1,19 @@
+{
+  "mcpServers": {
+    "ffmpeg": {
+      "command": "npx",
+      "args": ["-y", "ffmpeg-mcp"]
+    },
+    "elevenlabs": {
+      "command": "uvx",
+      "args": ["elevenlabs-mcp"],
+      "env": {
+        "ELEVENLABS_API_KEY": "YOUR_ELEVENLABS_API_KEY"
+      }
+    },
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem", "/path/to/your/video-projects"]
+    }
+  }
+}
