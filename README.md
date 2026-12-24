@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/social-preview.png" alt="Awesome MCP for Creatives" width="100%" /></p>
+
 # Awesome MCP for Creatives & Freelancers
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -26,20 +28,32 @@ If this saved you time, please drop a **Star** — it helps more creators discov
 
 ## Table of Contents
 
-- [Design & Creative Tools](#-design--creative-tools)
-- [ Client & Freelance Ops](#-client--freelance-ops)
-- [ Content, Media & Social](#-content-media--social)
-- [ Docs, Files & Knowledge Base](#-docs-files--knowledge-base)
-- [Search & Inspiration Research](#-search--inspiration-research)
-- [Dev Tools (for Designers & Builders)](#️-dev-tools-for-designers--builders)
-- [️ Official & Reference Servers](#️-official--reference-servers)
-- [Quick Start: Recommended 5-Server Stacks](#-quick-start-recommended-5-server-stacks)
-- [ How to Use This List & Best Practices](#-how-to-use-this-list--best-practices)
-- [ Contributing](#-contributing)
-- [ License](#-license)
+- [Design & Creative Tools](#design--creative-tools)
+- [Client & Freelance Ops](#client--freelance-ops)
+- [Content, Media & Social](#content-media--social)
+- [Docs, Files & Knowledge Base](#docs-files--knowledge-base)
+- [Search & Inspiration Research](#search--inspiration-research)
+- [Dev Tools (for Designers & Builders)](#dev-tools-for-designers--builders)
+- [Official & Reference Servers](#official--reference-servers)
+- [Quick Start: Recommended 5-Server Stacks](#copy-paste-starter-stacks)
+- [How to Use This List & Best Practices](#how-to-use-this-list--best-practices)
+- [Contributing](#contributing)
+- [License](#license)
 
 ---
 
+## Copy-Paste Starter Stacks
+
+Skip configuration guesswork — grab a ready-to-use JSON config from [`/stacks/`](./stacks/README.md):
+
+| Role | Config File | Included MCP Servers |
+| :--- | :--- | :--- |
+| **Brand & UI Designer** | [`stacks/brand-designer.json`](./stacks/brand-designer.json) | Figma · Notion · Local Filesystem |
+| **Video Editor & Reels** | [`stacks/video-editor.json`](./stacks/video-editor.json) | FFmpeg · ElevenLabs · Local Filesystem |
+| **3D & Creative Tech** | [`stacks/3d-creative-tech.json`](./stacks/3d-creative-tech.json) | Blender · Figma · Playwright |
+| **Solo Studio / Agency** | [`stacks/solo-founder-agency.json`](./stacks/solo-founder-agency.json) | Notion · GitHub · Local Filesystem |
+
+---
 ## Design & Creative Tools
 
 | Server | What it does | Honest Notes & Recommendation |
