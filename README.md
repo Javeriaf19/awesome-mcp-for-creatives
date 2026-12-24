@@ -218,6 +218,7 @@ Every server below is vetted for real creative, freelance, and solo-studio workf
 | Server | What it does | Honest Notes & Recommendation |
 | :--- | :--- | :--- |
 | **[Zapier MCP](https://github.com/zapier/zapier-mcp)** | Gives AI access to 6,000+ app actions (social scheduling, Slack alerts, form triggers, webhooks). | **The Swiss Army knife:** Fastest way to connect niche tools without writing custom glue code. |
+| **[Sofia MCP](https://github.com/badjilounes/sofia-mcp)** | Find a client’s photos in Sofia and schedule social posts with them. | **When to use:** You manage a client’s publishing calendar in Sofia. **When to skip:** You need offline editing or cannot grant OAuth access to a hosted service. |
 | **[Notion MCP](https://github.com/suekou/mcp-notion-server)** | Read and write Notion databases, content calendars, project trackers, and moodboards. | Completes the studio loop if your roadmaps and deliverables live in Notion. |
 | **[Media Toolkit / FFmpeg MCP](https://github.com/modelcontextprotocol/servers)** | Slice videos, convert formats, compress assets, and extract audio locally. | A lifesaver for video editors and motion designers needing fast batch media transforms. |
 
