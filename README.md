@@ -12,7 +12,8 @@
 
 <p align="center">
   <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-Compatible-111318?style=for-the-badge" alt="MCP Compatible" /></a>
-  <a href="skills/README.md"><img src="https://img.shields.io/badge/Agent_Skills-6_Modules-F5C542?style=for-the-badge&labelColor=111318" alt="Agent Skills" /></a>
+  <a href="skills/README.md"><img src="https://img.shields.io/badge/Agent_Skills-8_Modules-F5C542?style=for-the-badge&labelColor=111318" alt="Agent Skills" /></a>
+  <a href="bin/yuzu-doctor.mjs"><img src="https://img.shields.io/badge/CLI-yuzu--doctor-34D399?style=for-the-badge&labelColor=111318" alt="yuzu-doctor CLI" /></a>
   <a href="stacks/README.md"><img src="https://img.shields.io/badge/Starter_Stacks-4_Configs-111318?style=for-the-badge" alt="Starter Stacks" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge&labelColor=111318" alt="License: MIT" /></a>
 </p>
@@ -31,7 +32,8 @@
 | Layer | What You Get Today | Compatible Clients | Direct Access |
 | :--- | :--- | :--- | :--- |
 | **MCP Starter Stacks** | 4 copy-paste JSON configs (Design, Video, 3D, Solo Studio) | Claude Code, Cursor, Codex, Antigravity, Windsurf | [`/stacks/`](./stacks/README.md) |
-| **Production Agent Skills** | 6 sanitized `SKILL.md` playbooks (Anti-Slop QA, Brand, SOW, Reels, HITL) | Any Agent Skills / Markdown-capable AI client | [`/skills/`](./skills/README.md) |
+| **Production Agent Skills** | 8 sanitized `SKILL.md` playbooks (Anti-Slop, Brand Veto, Print Pre-Flight, SOW, Reels, HITL) | Any Agent Skills / Markdown-capable AI client | [`/skills/`](./skills/README.md) |
+| **`yuzu-doctor` CLI** | Zero-dependency Node.js MCP auditor (token bloat, secret leaks, HITL blast-radius check) | Node.js 18+ (`node bin/yuzu-doctor.mjs`) | [`bin/yuzu-doctor.mjs`](./bin/yuzu-doctor.mjs) |
 | **Curated MCP Directory** | 25+ vetted creative, freelance & media MCP servers (zero infra bloat) | Open Model Context Protocol (MCP) | [Jump to Directory](#7-curated-creative-mcp-server-directory) |
 | **Custom Setup & Yuzu Cloud** | Private agency backend builds & early access to hosted SaaS | Studios, Agencies & Solo Founders | [`javeriafarhan.me`](https://www.javeriafarhan.me) |
 
@@ -153,7 +155,19 @@ Copy the [`/skills/`](./skills/README.md) folders into your agent's skills direc
 - **Antigravity:** `~/.gemini/config/skills/<skill-name>/SKILL.md`
 - **Cursor / Windsurf:** `.cursor/rules/` or project rules
 
-### Step 3 — Run Your First Production Workflow
+### Step 3 — Audit Your Config With `yuzu-doctor` (Zero Dependencies!)
+Before connecting your AI client, run the built-in zero-dependency CLI to catch token bloat (`> 6` servers), hardcoded API key leaks, and unguarded external-write tools:
+
+```sh
+node bin/yuzu-doctor.mjs stacks/
+# Or audit your local Claude Desktop / Cursor MCP config:
+node bin/yuzu-doctor.mjs path/to/claude_desktop_config.json --json
+
+# Run unit tests (Node 18+ built-in test runner):
+npm test
+```
+
+### Step 4 — Run Your First Production Workflow
 Try any of these immediately in your AI chat:
 - *"Run `anti-ai-slop-design-audit` on my landing page and list every critical fix."*
 - *"Use `creative-client-proposal-sow` to turn these discovery notes into a 3-tier proposal with revision caps."*
@@ -186,6 +200,8 @@ Every module in [`/skills/`](./skills/README.md) follows the open Agent Skills f
 | **Editorial Carousel & Hooks** | [`editorial-carousel-and-hooks`](./skills/editorial-carousel-and-hooks/SKILL.md) | Canva, Notion, Exa | 6-stage visual narrative spine, 4 hook mistake checks, `1+1=3` text-visual asymmetry, and human-voice copy filters. |
 | **Short-Form Video Pacing** | [`short-form-video-pacing`](./skills/short-form-video-pacing/SKILL.md) | FFmpeg, ElevenLabs | 0-3s visual retention hooks, beat timing, safe-zone captions, sparse editorial SFX, and `-14 LUFS` mix targets. |
 | **Solo Studio HITL Ops** | [`solo-agency-hitl-ops`](./skills/solo-agency-hitl-ops/SKILL.md) | Gmail, Calendar, Notion | Lethal Trifecta defense, Read vs. Write approval matrix, prompt-injection isolation, and low-burnout weekly ops. |
+| **Brand Governance & Veto** | [`brand-governance-veto`](./skills/brand-governance-veto/SKILL.md) | Figma, Playwright, Filesystem | Programmatic Brand Veto Engine using [`brand.tokens.example.json`](./skills/brand-governance-veto/brand.tokens.example.json) to block off-brand UI and AI slop. |
+| **Print & Packaging Pre-Flight** | [`print-packaging-preflight`](./skills/print-packaging-preflight/SKILL.md) | Filesystem, Drive | Physical print & die-line QA: CMYK, 300 DPI, 3mm bleed, spot overprint die-line layer, barcode contrast & compliance. |
 
 ---
 
