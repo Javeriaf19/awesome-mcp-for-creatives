@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "brandName": "Your Studio or Product Name",
+  "version": "1.0.0",
+  "colors": {
+    "canvas": "#0B0C0E",
+    "surface": "#12151B",
+    "border": "#262C38",
+    "inkPrimary": "#F8F6F0",
+    "inkSecondary": "#A9B0BC",
+    "accent": "#F5C542",
+    "semantic": {
+      "success": "#34D399",
+      "warning": "#F59E0B",
+      "error": "#EF4444"
+    },
+    "forbiddenGradients": [
+      "default-purple-cyan-neon",
+      "unapproved-rainbow-mesh"
+    ]
+  },
+  "typography": {
+    "display": "Space Grotesk",
+    "body": "Inter",
+    "mono": "JetBrains Mono",
+    "maxFamilies": 2,
+    "minBodyPx": 16,
+    "minDesktopHeroRatio": 2.2
+  },
+  "accessibility": {
+    "minBodyContrast": 4.5,
+    "minUiContrast": 3.0,
+    "minTouchTargetPx": 24,
+    "requireReducedMotion": true
+  },
+  "voice": {
+    "rules": [
+      "Lead with concrete proof and specific numbers, never vague hype.",
+      "Keep sentences under 22 words in active voice.",
+      "Never use decorative emojis in UI chrome or developer documentation."
+    ],
+    "forbiddenWords": [
+      "delve",
+      "unlock",
+      "elevate",
+      "game-changer",
+      "seamlessly",
+      "testament to",
+      "fast-paced digital landscape",
+      "revolutionize"
+    ]
+  }
+}
