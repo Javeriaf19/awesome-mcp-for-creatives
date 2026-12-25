@@ -1,0 +1,33 @@
+{
+  "name": "yuzu-os",
+  "version": "0.2.0",
+  "description": "The open-source AI operating system for creative studios, designers, and solo founders — MCP stacks, production Agent Skills, and the yuzu-doctor config auditor.",
+  "type": "module",
+  "bin": {
+    "yuzu-doctor": "./bin/yuzu-doctor.mjs"
+  },
+  "scripts": {
+    "doctor": "node ./bin/yuzu-doctor.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "agent-skills",
+    "ai-agents",
+    "creative-studio",
+    "design-engineering",
+    "brand-governance",
+    "yuzu-os"
+  ],
+  "author": "Javeria Farhan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Javeriaf19/yuzu-os.git"
+  },
+  "homepage": "https://github.com/Javeriaf19/yuzu-os"
+}
