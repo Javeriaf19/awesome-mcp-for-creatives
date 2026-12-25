@@ -12,6 +12,8 @@ Production-ready `SKILL.md` modules built for designers, creative directors, vid
 | **Editorial Carousel & Hooks** | [`editorial-carousel-and-hooks/SKILL.md`](./editorial-carousel-and-hooks/SKILL.md) | Canva, Notion, Exa | Structures LinkedIn/Instagram carousels with scroll-stopping hooks and text-visual asymmetry. |
 | **Short-Form Video Pacing** | [`short-form-video-pacing/SKILL.md`](./short-form-video-pacing/SKILL.md) | FFmpeg, ElevenLabs | Plans 30-60s Reels/Shorts with 0-3s visual hooks, beat timing, sparse SFX cues, and `-14 LUFS` audio targets. |
 | **Solo Studio HITL Ops** | [`solo-agency-hitl-ops/SKILL.md`](./solo-agency-hitl-ops/SKILL.md) | Gmail, Calendar, Notion | Safe multi-agent studio operations with strict Human-in-the-Loop gates against accidental sends or prompt injection. |
+| **Brand Governance & Veto** | [`brand-governance-veto/SKILL.md`](./brand-governance-veto/SKILL.md) | Figma, Playwright, Filesystem | Ingests `brand.tokens.json` to programmatically VETO off-palette colors, bad contrast, and AI-slop copy before shipping. |
+| **Print & Packaging Pre-Flight** | [`print-packaging-preflight/SKILL.md`](./print-packaging-preflight/SKILL.md) | Filesystem, Drive | Physical print & die-line QA: CMYK, 300 DPI, 3mm bleed, spot overprint die-line layer, barcode quiet-zone & compliance. |
 
 ---
 
