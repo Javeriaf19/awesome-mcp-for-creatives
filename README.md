@@ -57,6 +57,7 @@
   - [7.5 Search & Inspiration Research](#75-search--inspiration-research)
   - [7.6 Dev Tools (for Designers & Builders)](#76-dev-tools-for-designers--builders)
   - [7.7 Official & Reference Servers](#77-official--reference-servers)
+  - [7.8 Companion Engineering, Evals & Security Repos](#78-companion-engineering-evals--security-repos)
 - [8. Open-Core Business Model & Yuzu Cloud SaaS Roadmap](#8-open-core-business-model--yuzu-cloud-saas-roadmap)
 - [9. Security, Privacy & The "Lethal Trifecta" Rule](#9-security-privacy--the-lethal-trifecta-rule)
 - [10. Custom Studio Setup, Early Access & Sponsorship](#10-custom-studio-setup-early-access--sponsorship)
@@ -271,6 +272,19 @@ Baseline servers maintained by the **[Model Context Protocol](https://github.com
 * **[Memory](https://github.com/modelcontextprotocol/servers/tree/main/src/memory)** — Persistent graph memory across sessions.
 * **[Sequential Thinking](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)** — Structured multi-step reasoning.
 * **[Time](https://github.com/modelcontextprotocol/servers/tree/main/src/time)** — Timezone scheduling and conversion.
+
+### 7.8 Companion Engineering, Evals & Security Repos
+
+For design engineers and AI builders scaling Yuzu OS into production software, pair these six vetted open-source ecosystems with your MCP stacks:
+
+| Domain | Recommended Open-Source Repos | Why It Matters in 2027-2030 |
+| :--- | :--- | :--- |
+| **System Design & Architecture** | [ByteByteGoHq/system-design-101](https://github.com/ByteByteGoHq/system-design-101), [donnemartin/system-design-primer](https://github.com/donnemartin/system-design-primer) | Visual architectural blueprints for caching, databases, and scalable backend systems. |
+| **Stateful Agent Orchestration** | [mastra-ai/mastra](https://github.com/mastra-ai/mastra), [langchain-ai/langgraph](https://github.com/langchain-ai/langgraph), [openai/openai-agents-sdk](https://github.com/openai/openai-agents-sdk) | Move beyond fragile single-turn prompts to stateful multi-step agent graphs with tracing and guardrails. |
+| **AI Evals & Verification** | [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo), [confident-ai/deepeval](https://github.com/confident-ai/deepeval) | Run deterministic regression evals on prompts, tools, and agent outputs inside CI/CD. |
+| **Security & Static Analysis** | [semgrep/semgrep](https://github.com/semgrep/semgrep), [aquasecurity/trivy](https://github.com/aquasecurity/trivy) | Automatically scan codebases and dependencies for OWASP flaws, CVEs, and secret leaks before merging. |
+| **Context & Local AI Infra** | [ollama/ollama](https://github.com/ollama/ollama), [microsoft/markitdown](https://github.com/microsoft/markitdown), [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | Run local open-weight models, convert docs to clean Markdown context, and trim terminal token bloat. |
+| **Accessibility & UI Craft** | [dequelabs/axe-core](https://github.com/dequelabs/axe-core), [devicons/devicon](https://github.com/devicons/devicon), [layer5io/sistent](https://github.com/layer5io/sistent) | Automated WCAG 2.2 accessibility verification, crisp vector iconography, and accessible design systems. |
 
 ---
 
