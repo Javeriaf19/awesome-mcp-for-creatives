@@ -1,0 +1,20 @@
+name: Yuzu OS CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run yuzu-doctor unit tests
+        run: npm test
+      - name: Audit all starter MCP stacks
+        run: node bin/yuzu-doctor.mjs stacks/
