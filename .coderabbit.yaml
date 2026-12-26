@@ -1,0 +1,23 @@
+# CodeRabbit configuration for Yuzu OS
+# Free for public open-source repositories: https://github.com/apps/coderabbitai
+language: "en-US"
+early_access: false
+reviews:
+  profile: "assertive"
+  request_changes_workflow: false
+  high_level_summary: true
+  poem: false
+  review_status: true
+  collapse_walkthrough: false
+  auto_review:
+    enabled: true
+    drafts: false
+  path_instructions:
+    - path: "bin/**/*.mjs"
+      instructions: "Audit for zero external dependencies, strict input validation, safe secret-pattern scanning, and clean CLI exit codes."
+    - path: "skills/**/SKILL.md"
+      instructions: "Verify valid YAML frontmatter (name + description), zero emojis, zero hardcoded secrets, zero private client names, and actionable checklists."
+    - path: "stacks/**/*.json"
+      instructions: "Verify valid JSON, <= 6 MCP servers (Rule of 5-6), and zero hardcoded API keys (placeholders or env vars only)."
+chat:
+  auto_reply: true
